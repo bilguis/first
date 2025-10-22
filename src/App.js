@@ -16,7 +16,7 @@ function App() {
       const [count, setCount] = useState(0);
 
   return (
-    <div className="  bg-cyan-200 ">
+    <div className="  bg-cyan-200  rounded-full  p-5 m-5 ">
       <Header/>
       <main>   
       <Routes>
